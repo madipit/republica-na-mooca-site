@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moradia perto da faculdade na Mooca — República na Mooca</title>
+<meta name="description" content="Quarto compartilhado a 5 minutos de São Judas Tadeu e SENAI Bresser. R$650/mês tudo incluso, sem fiador. Ideal para estudantes do interior de SP.">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18093610952"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18093610952');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VT9MJSVQNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VT9MJSVQNK');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --vm:#c8102e; --vm-d:#9b0c22; --azul:#1a2744;
+  --creme:#f8f6f2; --cinza:#f0ede8; --branco:#ffffff;
+  --txt:#1a1a1a; --txt-s:#5a5a5a; --txt-xs:#999; --borda:#e0dbd3;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Montserrat',sans-serif;background:var(--creme);color:var(--txt);font-size:16px;line-height:1.6;}
+a{color:inherit;text-decoration:none;}
+
+/* NAV */
+nav{background:var(--azul);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.25);}
+.nav-logo{display:flex;align-items:center;gap:10px;}
+.nav-logo-badge{background:var(--vm);color:#fff;font-weight:800;font-size:13px;padding:6px 10px;letter-spacing:.04em;border-radius:4px;}
+.nav-logo-text{color:#fff;font-size:13px;font-weight:500;opacity:.8;display:none;}
+@media(min-width:480px){.nav-logo-text{display:block;}}
+.nav-back{color:rgba(255,255,255,.65);font-size:12px;font-weight:500;display:none;align-items:center;gap:4px;transition:color .2s;}
+.nav-back:hover{color:#fff;}
+@media(min-width:640px){.nav-back{display:flex;}}
+.nav-cta{background:#25d366;color:#fff;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;padding:9px 16px;border-radius:50px;display:flex;align-items:center;gap:6px;white-space:nowrap;transition:background .2s,transform .15s;}
+.nav-cta:hover{background:#1ebe5b;transform:scale(1.03);}
+
+/* HERO */
+.hero{background:var(--azul);color:#fff;padding:52px 20px 48px;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:var(--vm);opacity:.07;border-radius:50%;pointer-events:none;}
+.hero-eyebrow{display:inline-block;background:rgba(200,16,46,.18);border:1px solid rgba(200,16,46,.4);color:#ff8a9b;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 14px;border-radius:50px;margin-bottom:20px;}
+.hero h1{font-size:clamp(26px,7vw,44px);font-weight:800;line-height:1.15;max-width:680px;margin:0 auto 16px;letter-spacing:-.02em;}
+.hero h1 em{font-family:'Playfair Display',serif;font-style:italic;color:#ff8a9b;font-weight:400;}
+.hero-sub{font-size:clamp(15px,3.5vw,18px);color:rgba(255,255,255,.75);max-width:540px;margin:0 auto 32px;line-height:1.55;}
+.hero-sub strong{color:#fff;font-weight:700;}
+.hero-cta{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-family:'Montserrat',sans-serif;font-weight:700;font-size:16px;padding:16px 32px;border-radius:50px;transition:background .2s,transform .15s,box-shadow .2s;box-shadow:0 4px 24px rgba(37,211,102,.35);}
+.hero-cta:hover{background:#1ebe5b;transform:translateY(-2px);box-shadow:0 8px 32px rgba(37,211,102,.45);}
+.hero-meta{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;}
+.hero-pill{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:50px;padding:7px 14px;font-size:13px;color:rgba(255,255,255,.85);}
+
+/* SECTION */
+.section{padding:56px 20px;}
+.section-cinza{background:var(--cinza);}
+.section-header{text-align:center;max-width:600px;margin:0 auto 40px;}
+.section-eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--vm);margin-bottom:10px;}
+.section-header h2{font-size:clamp(22px,5vw,32px);font-weight:800;color:var(--azul);line-height:1.2;letter-spacing:-.02em;}
+.section-header p{margin-top:10px;color:var(--txt-s);font-size:15px;}
+
+/* ARGS */
+.args-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px;margin:0 auto;}
+@media(min-width:680px){.args-grid{grid-template-columns:repeat(4,1fr);}}
+.arg-card{background:var(--branco);border:1px solid var(--borda);border-radius:14px;padding:22px 16px;text-align:center;transition:transform .2s,box-shadow .2s;}
+.arg-card:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,.08);}
+.arg-icon{width:48px;height:48px;background:var(--creme);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:22px;}
+.arg-card h3{font-size:13px;font-weight:700;color:var(--azul);margin-bottom:6px;line-height:1.3;}
+.arg-card p{font-size:12px;color:var(--txt-s);line-height:1.5;}
+
+/* CARROSSEL */
+.carousel-outer{max-width:900px;margin:0 auto;position:relative;}
+.carousel-track-wrap{overflow:hidden;border-radius:16px;}
+.carousel-track{
+  display:flex;
+  gap:16px;
+  transition:transform .35s cubic-bezier(.4,0,.2,1);
+  cursor:grab;
+  will-change:transform;
+  user-select:none;
+  -webkit-user-select:none;
+}
+.carousel-track:active{cursor:grabbing;}
+.uni-card{
+  flex:0 0 calc(100% - 40px);
+  max-width:420px;
+  background:var(--branco);
+  border:1px solid var(--borda);
+  border-radius:16px;
+  padding:0 0 24px;
+  overflow:hidden;
+  position:relative;
+}
+@media(min-width:640px){
+  .uni-card{flex:0 0 380px;}
+}
+.uni-badge{position:absolute;top:12px;right:12px;background:var(--vm);color:#fff;font-size:10px;font-weight:700;padding:4px 10px;border-radius:50px;letter-spacing:.04em;z-index:2;}
+.uni-img{width:100%;height:160px;object-fit:cover;display:block;}
+.uni-body{padding:16px 20px 0;}
+.uni-icon{width:48px;height:48px;background:var(--creme);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:10px;}
+.uni-card h3{font-size:16px;font-weight:800;color:var(--azul);margin-bottom:4px;}
+.uni-dist{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--vm);font-weight:600;margin-bottom:14px;}
+.uni-cursos-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--txt-xs);margin-bottom:7px;}
+.curso-tag{display:inline-block;background:var(--creme);border:1px solid var(--borda);font-size:11px;font-weight:600;padding:3px 9px;border-radius:50px;margin:2px 2px 2px 0;color:var(--txt-s);}
+.uni-mensalidade{display:flex;align-items:center;justify-content:space-between;background:var(--creme);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:12px;}
+.uni-mensalidade-label{color:var(--txt-s);}
+.uni-mensalidade-valor{font-weight:700;color:var(--azul);}
+.uni-maps-btn{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--azul);color:var(--azul);font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;padding:8px 16px;border-radius:50px;transition:background .2s,color .2s;}
+.uni-maps-btn:hover{background:var(--azul);color:#fff;}
+
+.carousel-dots{display:flex;justify-content:center;gap:8px;margin-top:20px;}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--borda);cursor:pointer;transition:background .2s,transform .2s;border:none;}
+.dot.active{background:var(--vm);transform:scale(1.3);}
+.carousel-arrows{display:none;justify-content:center;gap:12px;margin-top:16px;}
+@media(min-width:640px){.carousel-arrows{display:flex;}}
+.arr-btn{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--borda);background:var(--branco);color:var(--azul);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s;}
+.arr-btn:hover{background:var(--azul);color:#fff;border-color:var(--azul);}
+
+/* NÍVEL 2 */
+.nivel2-section{padding:0 20px 56px;}
+.nivel2-header{text-align:center;max-width:600px;margin:0 auto 28px;}
+.nivel2-header h3{font-size:clamp(18px,4vw,24px);font-weight:800;color:var(--azul);letter-spacing:-.02em;margin-bottom:6px;}
+.nivel2-header p{font-size:14px;color:var(--txt-s);}
+.nivel2-grid{display:grid;gap:14px;max-width:760px;margin:0 auto;}
+@media(min-width:640px){.nivel2-grid{grid-template-columns:repeat(3,1fr);}}
+.nivel2-card{background:var(--branco);border:1px solid var(--borda);border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s;}
+.nivel2-card:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,.08);}
+.nivel2-img{width:100%;height:140px;object-fit:cover;display:block;}
+.nivel2-body{padding:16px;}
+.nivel2-badge{display:inline-block;background:#e8f4fd;color:#1565c0;font-size:10px;font-weight:700;padding:3px 9px;border-radius:50px;margin-bottom:8px;letter-spacing:.04em;}
+.nivel2-card h4{font-size:14px;font-weight:800;color:var(--azul);margin-bottom:4px;}
+.nivel2-dist{font-size:12px;color:var(--txt-s);display:flex;align-items:center;gap:4px;margin-bottom:10px;}
+.nivel2-cursos{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:12px;}
+.nivel2-maps{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--azul);border:1.5px solid var(--borda);border-radius:50px;padding:5px 12px;transition:background .2s,color .2s;}
+.nivel2-maps:hover{background:var(--azul);color:#fff;border-color:var(--azul);}
+.nivel2-metro-hint{max-width:760px;margin:20px auto 0;background:var(--creme);border:1px solid var(--borda);border-radius:12px;padding:14px 18px;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--txt-s);}
+.nivel2-metro-hint strong{color:var(--azul);}
+.nivel2-metro-thumb{width:80px;height:44px;object-fit:cover;border-radius:6px;flex-shrink:0;}
+
+/* CALENDÁRIO */
+.cal-grid{display:grid;gap:12px;max-width:760px;margin:0 auto;}
+.cal-event{display:flex;align-items:flex-start;gap:16px;background:var(--branco);border:1px solid var(--borda);border-radius:12px;padding:16px 18px;transition:transform .15s;}
+.cal-event:hover{transform:translateX(4px);}
+.cal-date{min-width:72px;text-align:center;background:var(--creme);border-radius:8px;padding:8px 6px;flex-shrink:0;}
+.cal-date-month{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--vm);}
+.cal-date-day{font-size:22px;font-weight:800;color:var(--azul);line-height:1.1;}
+.cal-date-year{font-size:10px;color:var(--txt-xs);font-weight:600;}
+.cal-info h4{font-size:14px;font-weight:700;color:var(--azul);margin-bottom:3px;}
+.cal-info p{font-size:12px;color:var(--txt-s);}
+.cal-tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:50px;margin-top:4px;}
+.cal-tag-enem{background:#fff3cd;color:#8a6200;}
+.cal-tag-fuvest{background:#d4edda;color:#155724;}
+.cal-tag-local{background:#cce5ff;color:#004085;}
+.cal-disclaimer{text-align:center;font-size:11px;color:var(--txt-xs);margin-top:20px;font-style:italic;}
+
+/* CALCULADORA */
+.calc-wrap{max-width:680px;margin:0 auto;background:var(--branco);border:1px solid var(--borda);border-radius:20px;padding:32px 24px;}
+.calc-slider-wrap{margin-bottom:28px;}
+.calc-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+.calc-label-text{font-size:14px;font-weight:600;color:var(--txt-s);}
+.calc-label-val{font-size:18px;font-weight:800;color:var(--azul);}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:3px;background:linear-gradient(to right,var(--vm) 0%,var(--vm) var(--pct,30%),var(--borda) var(--pct,30%),var(--borda) 100%);outline:none;cursor:pointer;}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--vm);border:3px solid #fff;box-shadow:0 2px 8px rgba(200,16,46,.3);cursor:pointer;}
+.calc-compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px;}
+.calc-col{border-radius:14px;padding:18px 16px;}
+.calc-col-kitnet{background:var(--creme);border:1px solid var(--borda);}
+.calc-col-rep{background:var(--azul);color:#fff;}
+.calc-col-title{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px;opacity:.7;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:13px;}
+.calc-row-label{opacity:.75;}
+.calc-row-val{font-weight:700;}
+.calc-total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.15);padding-top:10px;margin-top:4px;font-size:15px;font-weight:800;}
+.calc-col-kitnet .calc-total{border-color:var(--borda);}
+.calc-economy{background:linear-gradient(135deg,var(--vm),var(--vm-d));border-radius:14px;padding:18px 20px;text-align:center;color:#fff;}
+.calc-economy p{font-size:13px;opacity:.85;margin-bottom:4px;}
+.calc-economy .big{font-size:28px;font-weight:800;}
+.calc-economy .sub{font-size:12px;opacity:.75;margin-top:4px;}
+.calc-commute{margin-top:14px;background:var(--creme);border:1px dashed var(--borda);border-radius:12px;padding:14px 16px;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--txt-s);}
+.calc-commute strong{color:var(--azul);}
+
+/* INCLUSO */
+.incluso-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:680px;margin:0 auto;}
+@media(min-width:640px){.incluso-grid{grid-template-columns:repeat(3,1fr);}}
+.incluso-item{display:flex;align-items:flex-start;gap:12px;background:var(--branco);border:1px solid var(--borda);border-radius:12px;padding:16px;}
+.incluso-icon{font-size:22px;flex-shrink:0;margin-top:2px;}
+.incluso-item h4{font-size:13px;font-weight:700;color:var(--azul);margin-bottom:4px;}
+.incluso-item p{font-size:12px;color:var(--txt-s);line-height:1.45;}
+
+/* DEPOIMENTOS */
+.dep-grid{display:grid;gap:16px;max-width:680px;margin:0 auto;}
+@media(min-width:560px){.dep-grid{grid-template-columns:1fr 1fr;}}
+.dep-card{background:var(--branco);border:1px solid var(--borda);border-radius:14px;padding:22px;}
+.dep-stars{color:#f5a623;font-size:14px;margin-bottom:10px;}
+.dep-card blockquote{font-size:14px;color:var(--txt-s);line-height:1.6;margin-bottom:14px;}
+.dep-author{display:flex;align-items:center;gap:10px;}
+.dep-avatar{width:36px;height:36px;background:var(--creme);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--azul);border:2px solid var(--borda);flex-shrink:0;}
+.dep-author-name{font-size:13px;font-weight:700;color:var(--azul);}
+.dep-author-role{font-size:11px;color:var(--txt-xs);}
+
+/* STEPS */
+.steps-grid{display:grid;gap:16px;max-width:720px;margin:0 auto;}
+@media(min-width:640px){.steps-grid{grid-template-columns:repeat(4,1fr);}}
+.step-card{text-align:center;padding:24px 16px;background:var(--branco);border:1px solid var(--borda);border-radius:14px;}
+.step-num{width:40px;height:40px;background:var(--vm);color:#fff;font-weight:800;font-size:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
+.step-card h4{font-size:14px;font-weight:700;color:var(--azul);margin-bottom:6px;}
+.step-card p{font-size:12px;color:var(--txt-s);line-height:1.5;}
+
+/* CTA FINAL */
+.cta-final{background:var(--azul);padding:64px 20px;text-align:center;color:#fff;}
+.cta-final h2{font-size:clamp(24px,6vw,38px);font-weight:800;line-height:1.2;max-width:560px;margin:0 auto 12px;letter-spacing:-.02em;}
+.cta-final h2 em{font-family:'Playfair Display',serif;font-style:italic;color:#ff8a9b;}
+.cta-final p{color:rgba(255,255,255,.7);font-size:15px;max-width:440px;margin:0 auto 32px;line-height:1.55;}
+.cta-final-btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;font-family:'Montserrat',sans-serif;font-weight:700;font-size:17px;padding:18px 36px;border-radius:50px;box-shadow:0 4px 28px rgba(37,211,102,.4);transition:background .2s,transform .15s;}
+.cta-final-btn:hover{background:#1ebe5b;transform:translateY(-2px);}
+.cta-urgency{margin-top:18px;font-size:13px;color:rgba(255,255,255,.55);display:flex;align-items:center;justify-content:center;gap:6px;}
+.cta-urgency::before{content:'';display:inline-block;width:8px;height:8px;background:#25d366;border-radius:50%;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.5;transform:scale(.85);}}
+
+/* FOOTER */
+footer{background:#0f1729;color:rgba(255,255,255,.45);text-align:center;padding:24px 20px;font-size:12px;}
+footer a{color:rgba(255,255,255,.6);}
+footer a:hover{color:#fff;}
+
+/* FLOAT */
+.wa-float-btn{position:fixed;bottom:24px;right:20px;width:58px;height:58px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.5);z-index:200;transition:transform .2s,box-shadow .2s;}
+.wa-float-btn:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.65);}
+.wa-float-btn svg{width:30px;height:30px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <span class="nav-logo-badge">República</span>
+    <span class="nav-logo-text">na Mooca</span>
+  </div>
+  <a class="nav-back" href="https://republicanamooca.com.br">← Voltar ao site</a>
+  <a class="nav-cta"
+     onclick="gtag('event','conversion',{'send_to':'AW-18093610952/XaOkCNuozbocEMiv2rND','value':1.0,'currency':'EUR'})"
+     href="https://wa.me/34600000000?text=Ol%C3%A1!+Vou+estudar+em+SP+e+quero+saber+sobre+a+rep%C3%BAblica+perto+da+universidade"
+     target="_blank" rel="noopener">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.92 11.92 0 0012 0C5.37 0 0 5.37 0 12a11.9 11.9 0 001.64 6.07L0 24l6.12-1.6A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12a11.93 11.93 0 00-3.48-8.52zM12 22a9.93 9.93 0 01-5.05-1.38l-.36-.22-3.74.98 1-3.64-.24-.38A9.94 9.94 0 012 12C2 6.48 6.48 2 12 2a9.95 9.95 0 0110 10c0 5.52-4.48 10-10 10zm5.44-7.48c-.3-.15-1.76-.87-2.03-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.12 8.12 0 01-2.4-1.48 9.1 9.1 0 01-1.66-2.07c-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    Falar no WhatsApp
+  </a>
+</nav>
+
+<section class="hero">
+  <div class="hero-eyebrow">Para estudantes do interior de SP</div>
+  <h1>Vai estudar em São Paulo?<br><em>Sua moradia já está resolvida.</em></h1>
+  <p class="hero-sub">Quarto compartilhado a 5 minutos das universidades da Mooca.<br>
+  <strong>R$650/mês tudo incluso</strong> — água, luz, gás, internet 120Mb — sem fiador, sem burocracia.</p>
+  <a class="hero-cta"
+     onclick="gtag('event','conversion',{'send_to':'AW-18093610952/XaOkCNuozbocEMiv2rND','value':1.0,'currency':'EUR'})"
+     href="https://wa.me/34600000000?text=Ol%C3%A1!+Vou+estudar+em+SP+e+quero+saber+sobre+a+rep%C3%BAblica+perto+da+universidade"
+     target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.92 11.92 0 0012 0C5.37 0 0 5.37 0 12a11.9 11.9 0 001.64 6.07L0 24l6.12-1.6A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12a11.93 11.93 0 00-3.48-8.52zM12 22a9.93 9.93 0 01-5.05-1.38l-.36-.22-3.74.98 1-3.64-.24-.38A9.94 9.94 0 012 12C2 6.48 6.48 2 12 2a9.95 9.95 0 0110 10c0 5.52-4.48 10-10 10zm5.44-7.48c-.3-.15-1.76-.87-2.03-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.12 8.12 0 01-2.4-1.48 9.1 9.1 0 01-1.66-2.07c-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    Garantir minha vaga — WhatsApp
+  </a>
+  <div class="hero-meta">
+    <span class="hero-pill">📍 Rua San Gennaro, 76, Mooca</span>
+    <span class="hero-pill">🎓 5 min de São Judas Tadeu</span>
+    <span class="hero-pill">🚇 8 min do SENAI Bresser</span>
+  </div>
+</section>
+
+<section class="section section-cinza">
+  <div class="section-header">
+    <div class="section-eyebrow">Por que morar perto da faculdade?</div>
+    <h2>Foco nos estudos, não no transporte</h2>
+    <p>Cada hora no metrô é uma hora a menos estudando — ou dormindo.</p>
+  </div>
+  <div class="args-grid">
+    <div class="arg-card"><div class="arg-icon">⏱️</div><h3>Sem perder tempo</h3><p>Dorme e acorda perto da aula. Sem 1h de metrô por dia.</p></div>
+    <div class="arg-card"><div class="arg-icon">📚</div><h3>Foco nos estudos</h3><p>Todo mundo na república estuda. O ambiente ajuda a manter o ritmo.</p></div>
+    <div class="arg-card"><div class="arg-icon">💰</div><h3>Economia real</h3><p>R$650 tudo incluso. Sem conta de luz surpresa no fim do mês.</p></div>
+    <div class="arg-card"><div class="arg-icon">📄</div><h3>Sem fiador</h3><p>Sem pedir para a família assinar documento nenhum. Caução de 1 mês e pronto.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Universidades próximas</div>
+    <h2>Perto das melhores faculdades da Mooca</h2>
+    <p>Arraste para ver as distâncias e cursos de cada universidade.</p>
+  </div>
+  <div class="carousel-outer">
+    <div class="carousel-track-wrap">
+      <div class="carousel-track" id="carouselTrack">
+
+        <div class="uni-card">
+          <span class="uni-badge">Na mesma rua</span>
+          <img class="uni-img" src="imgs/extracted-univ/img-1.jpg" alt="São Judas Tadeu Campus Mooca" loading="lazy">
+          <div class="uni-body">
+            <h3>São Judas Tadeu</h3>
+            <div class="uni-dist">📍 5 minutos a pé — Campus Mooca</div>
+            <div class="uni-cursos-label">Cursos disponíveis</div>
+            <div style="margin-bottom:12px"><span class="curso-tag">Direito</span><span class="curso-tag">Psicologia</span><span class="curso-tag">Educação Física</span><span class="curso-tag">Administração</span><span class="curso-tag">Eng. Civil</span><span class="curso-tag">Nutrição</span></div>
+            <div class="uni-mensalidade"><span class="uni-mensalidade-label">Mensalidade estimada</span><span class="uni-mensalidade-valor">R$800–R$2.200/mês</span></div>
+            <a class="uni-maps-btn" href="https://maps.google.com/?q=Rua+Taquari+546+Mooca+São+Paulo" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+          </div>
+        </div>
+
+        <div class="uni-card">
+          <span class="uni-badge">Saída do metrô</span>
+          <img class="uni-img" src="imgs/extracted-univ/img-2.jpg" alt="Escola SENAI Bresser" loading="lazy">
+          <div class="uni-body">
+            <h3>SENAI Bresser</h3>
+            <div class="uni-dist">📍 8 minutos a pé — Metrô Bresser</div>
+            <div class="uni-cursos-label">Cursos técnicos</div>
+            <div style="margin-bottom:12px"><span class="curso-tag">Mecatrônica</span><span class="curso-tag">Automação</span><span class="curso-tag">Eletrotécnica</span><span class="curso-tag">Informática</span><span class="curso-tag">Logística</span></div>
+            <div class="uni-mensalidade"><span class="uni-mensalidade-label">Mensalidade</span><span class="uni-mensalidade-valor">Subsidiada / Gratuita</span></div>
+            <a class="uni-maps-btn" href="https://maps.google.com/?q=Rua+dos+Trilhos+1100+Mooca+São+Paulo" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+          </div>
+        </div>
+
+        <div class="uni-card">
+          <span class="uni-badge">10 min a pé</span>
+          <img class="uni-img" src="imgs/extracted-univ/img-3.jpg" alt="Centro Universitário FAM" loading="lazy">
+          <div class="uni-body">
+            <h3>Centro Universitário FAM</h3>
+            <div class="uni-dist">📍 10 minutos a pé — Ipiranga</div>
+            <div class="uni-cursos-label">Cursos disponíveis</div>
+            <div style="margin-bottom:12px"><span class="curso-tag">Direito</span><span class="curso-tag">Administração</span><span class="curso-tag">Psicologia</span><span class="curso-tag">Ciências Contábeis</span><span class="curso-tag">Eng. de Produção</span></div>
+            <div class="uni-mensalidade"><span class="uni-mensalidade-label">Mensalidade estimada</span><span class="uni-mensalidade-valor">R$700–R$1.800/mês</span></div>
+            <a class="uni-maps-btn" href="https://maps.google.com/?q=FAM+Centro+Universitário+São+Paulo" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+          </div>
+        </div>
+
+        <div class="uni-card">
+          <span class="uni-badge">20 min de metrô</span>
+          <img class="uni-img" src="imgs/extracted-univ/img-4.jpg" alt="Universidade Anhembi Morumbi" loading="lazy">
+          <div class="uni-body">
+            <h3>Anhembi Morumbi</h3>
+            <div class="uni-dist">📍 20 minutos — Vila Olímpia</div>
+            <div class="uni-cursos-label">Cursos disponíveis</div>
+            <div style="margin-bottom:12px"><span class="curso-tag">Medicina</span><span class="curso-tag">Gastronomia</span><span class="curso-tag">Publicidade</span><span class="curso-tag">Moda</span><span class="curso-tag">Engenharia</span></div>
+            <div class="uni-mensalidade"><span class="uni-mensalidade-label">Mensalidade estimada</span><span class="uni-mensalidade-valor">R$1.200–R$4.500/mês</span></div>
+            <a class="uni-maps-btn" href="https://maps.google.com/?q=Anhembi+Morumbi+São+Paulo" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="carousel-dots" id="carouselDots">
+      <button class="dot active" onclick="goTo(0)"></button>
+      <button class="dot" onclick="goTo(1)"></button>
+      <button class="dot" onclick="goTo(2)"></button>
+      <button class="dot" onclick="goTo(3)"></button>
+    </div>
+    <div class="carousel-arrows">
+      <button class="arr-btn" onclick="shiftCarousel(-1)">←</button>
+      <button class="arr-btn" onclick="shiftCarousel(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<div class="nivel2-section">
+  <div class="nivel2-header">
+    <h3>Também acessíveis por metrô</h3>
+    <p>Mais opções de universidades a menos de 30 minutos da república.</p>
+  </div>
+  <div class="nivel2-grid">
+    <div class="nivel2-card">
+      <img class="nivel2-img" src="imgs/extracted-univ/img-5.jpg" alt="Mackenzie campus Higienópolis" loading="lazy">
+      <div class="nivel2-body">
+        <span class="nivel2-badge">~25 min de metrô</span>
+        <h4>Mackenzie</h4>
+        <div class="nivel2-dist">📍 Higienópolis — Linha 4 amarela</div>
+        <div class="nivel2-cursos"><span class="curso-tag">Engenharia</span><span class="curso-tag">Direito</span><span class="curso-tag">Arquitetura</span><span class="curso-tag">Administração</span></div>
+        <a class="nivel2-maps" href="https://maps.google.com/?q=Universidade+Presbiteriana+Mackenzie" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+      </div>
+    </div>
+    <div class="nivel2-card">
+      <img class="nivel2-img" src="imgs/extracted-univ/img-6.jpg" alt="PUC-SP campus Perdizes" loading="lazy">
+      <div class="nivel2-body">
+        <span class="nivel2-badge">~25 min de metrô</span>
+        <h4>PUC-SP</h4>
+        <div class="nivel2-dist">📍 Perdizes — Linha 4 amarela</div>
+        <div class="nivel2-cursos"><span class="curso-tag">Direito</span><span class="curso-tag">Psicologia</span><span class="curso-tag">Administração</span><span class="curso-tag">Comunicação</span></div>
+        <a class="nivel2-maps" href="https://maps.google.com/?q=PUC-SP+Perdizes" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+      </div>
+    </div>
+    <div class="nivel2-card">
+      <div style="height:140px;background:linear-gradient(135deg,#1a2744,#2d4080);display:flex;align-items:center;justify-content:center;">
+        <span style="color:#fff;font-size:32px;font-weight:800;letter-spacing:-.02em;opacity:.9">FMU</span>
+      </div>
+      <div class="nivel2-body">
+        <span class="nivel2-badge">~20 min de metrô</span>
+        <h4>FMU — FIAM-FAAM</h4>
+        <div class="nivel2-dist">📍 Liberdade — Linha 1 azul</div>
+        <div class="nivel2-cursos"><span class="curso-tag">Direito</span><span class="curso-tag">Pedagogia</span><span class="curso-tag">Administração</span><span class="curso-tag">Ciências Contábeis</span></div>
+        <a class="nivel2-maps" href="https://maps.google.com/?q=FMU+Liberdade+São+Paulo" target="_blank" rel="noopener">🗺️ Ver no Maps</a>
+      </div>
+    </div>
+  </div>
+  <div class="nivel2-metro-hint">
+    <img class="nivel2-metro-thumb" src="imgs/extracted-univ/img-7.jpg" alt="Metrô Higienópolis-Mackenzie">
+    <div>A Mooca tem acesso direto às linhas 3 (vermelha) e 2 (verde). Em 20–30 minutos você chega em qualquer ponto da cidade. <strong>Morar na Mooca é morar no centro estratégico de SP.</strong></div>
+  </div>
+</div>
+
+<section class="section section-cinza">
+  <div class="section-header">
+    <div class="section-eyebrow">Datas importantes 2026 / 2027</div>
+    <h2>Calendário de vestibulares</h2>
+    <p>Planeje sua mudança para São Paulo com antecedência.</p>
+  </div>
+  <div class="cal-grid">
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Nov</div><div class="cal-date-day">8–15</div><div class="cal-date-year">2026</div></div><div class="cal-info"><h4>ENEM 2026 — Provas</h4><p>Dia 8: Linguagens, Ciências Humanas e Redação · Dia 15: Matemática e Ciências da Natureza</p><span class="cal-tag cal-tag-enem">ENEM</span></div></div>
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Nov</div><div class="cal-date-day">1</div><div class="cal-date-year">2026</div></div><div class="cal-info"><h4>FUVEST 2027 — 1ª Fase (USP)</h4><p>80 questões de múltipla escolha. Inscrições: 17 ago – 9 out 2026.</p><span class="cal-tag cal-tag-fuvest">FUVEST / USP</span></div></div>
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Dez</div><div class="cal-date-day">6–7</div><div class="cal-date-year">2026</div></div><div class="cal-info"><h4>FUVEST 2027 — 2ª Fase (USP)</h4><p>Provas discursivas. Convocados divulgados em 23 de novembro de 2026.</p><span class="cal-tag cal-tag-fuvest">FUVEST / USP</span></div></div>
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Ago</div><div class="cal-date-day">17</div><div class="cal-date-year">2026</div></div><div class="cal-info"><h4>FUVEST 2027 — Início das inscrições</h4><p>Inscrições abertas de 17 ago a 9 out 2026. Isenção: até 10 de julho.</p><span class="cal-tag cal-tag-fuvest">FUVEST / USP</span></div></div>
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Fev</div><div class="cal-date-day">1</div><div class="cal-date-year">2027</div></div><div class="cal-info"><h4>Início do semestre — Universidades particulares</h4><p>Maioria das faculdades começa em fevereiro. Feche sua vaga na república antes dessa data.</p><span class="cal-tag cal-tag-local">Semestre letivo</span></div></div>
+    <div class="cal-event"><div class="cal-date"><div class="cal-date-month">Ago</div><div class="cal-date-day">1</div><div class="cal-date-year">2027</div></div><div class="cal-info"><h4>Início do 2º semestre</h4><p>Entrada no meio do ano também é possível — vagas costumam ser mais disputadas.</p><span class="cal-tag cal-tag-local">Semestre letivo</span></div></div>
+  </div>
+  <p class="cal-disclaimer">Datas sujeitas a alteração — confirme sempre no site oficial de cada instituição.</p>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Calculadora de economia</div>
+    <h2>Quanto você vai gastar em SP?</h2>
+    <p>Compare o custo real de uma kitnet com a república.</p>
+  </div>
+  <div class="calc-wrap">
+    <div class="calc-slider-wrap">
+      <div class="calc-label">
+        <span class="calc-label-text">Aluguel de uma kitnet em SP</span>
+        <span class="calc-label-val" id="sliderVal">R$1.200</span>
+      </div>
+      <input type="range" min="800" max="2500" value="1200" step="50" id="rentSlider" oninput="calcUpdate(this.value)">
+    </div>
+    <div class="calc-compare">
+      <div class="calc-col calc-col-kitnet">
+        <div class="calc-col-title">Kitnet em SP</div>
+        <div class="calc-row"><span class="calc-row-label">Aluguel</span><span class="calc-row-val" id="cKitnet">R$1.200</span></div>
+        <div class="calc-row"><span class="calc-row-label">Luz + água + internet + gás</span><span class="calc-row-val">R$420</span></div>
+        <div class="calc-total"><span>Total/mês</span><span id="cKitnetTotal">R$1.620</span></div>
+      </div>
+      <div class="calc-col calc-col-rep">
+        <div class="calc-col-title" style="color:rgba(255,255,255,.55)">República na Mooca</div>
+        <div class="calc-row"><span class="calc-row-label">Quarto compartilhado</span><span class="calc-row-val">R$650</span></div>
+        <div class="calc-row"><span class="calc-row-label">Água, luz, internet, gás</span><span class="calc-row-val">Incluso</span></div>
+        <div class="calc-total"><span>Total/mês</span><span>R$650</span></div>
+      </div>
+    </div>
+    <div class="calc-economy">
+      <p>Você economiza por mês</p>
+      <div class="big" id="cEconomy">R$970</div>
+      <div class="sub" id="cEconomyYear">R$11.640 em 12 meses</div>
+    </div>
+    <div class="calc-commute">
+      <span style="font-size:22px">🚇</span>
+      <div>Se morar longe da faculdade, você vai gastar em média <strong>40 horas/mês</strong> no transporte público. Perto da república, o metrô é só quando você quiser sair.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cinza">
+  <div class="section-header">
+    <div class="section-eyebrow">Tudo incluso no R$650</div>
+    <h2>Sem surpresa no fim do mês</h2>
+    <p>Paga R$650 e não pensa mais em nada.</p>
+  </div>
+  <div class="incluso-grid">
+    <div class="incluso-item"><div class="incluso-icon">📶</div><div><h4>Internet 120Mb</h4><p>Para estudar, fazer trabalhos e assistir aula online sem travar.</p></div></div>
+    <div class="incluso-item"><div class="incluso-icon">💡</div><div><h4>Água e luz</h4><p>Incluso. Sem surpresa no bolso no fim do mês.</p></div></div>
+    <div class="incluso-item"><div class="incluso-icon">🍳</div><div><h4>Cozinha gourmet</h4><p>Cozinhe o seu e economize muito mais do que pedindo delivery todo dia.</p></div></div>
+    <div class="incluso-item"><div class="incluso-icon">👕</div><div><h4>Lavanderia</h4><p>Sem precisar carregar roupa para o interior no fim de semana.</p></div></div>
+    <div class="incluso-item"><div class="incluso-icon">📄</div><div><h4>Sem fiador</h4><p>Sem precisar pedir nada para a família. Caução de 1 mês e pronto.</p></div></div>
+    <div class="incluso-item"><div class="incluso-icon">🔒</div><div><h4>Ambiente tranquilo</h4><p>República masculina. Todo mundo estudante ou trabalhando.</p></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <div class="section-eyebrow">Quem mora aqui</div>
+    <h2>O que os moradores falam</h2>
+  </div>
+  <div class="dep-grid">
+    <div class="dep-card"><div class="dep-stars">★★★★★</div><blockquote>"Vim de Campinas para fazer a faculdade aqui. Não tinha referência nenhuma em SP. A república foi a melhor escolha — fica perto da faculdade e já cheguei com tudo resolvido sem precisar de fiador."</blockquote><div class="dep-author"><div class="dep-avatar">R</div><div><div class="dep-author-name">Rafael M.</div><div class="dep-author-role">Estudante · Veio de Campinas</div></div></div></div>
+    <div class="dep-card"><div class="dep-stars">★★★★★</div><blockquote>"Ótima localização, perto da Anhembi. Preço justo para tudo que está incluso. Não fico pensando em conta de luz — foco total nos estudos."</blockquote><div class="dep-author"><div class="dep-avatar">C</div><div><div class="dep-author-name">Carlos A.</div><div class="dep-author-role">Estudante · Anhembi Morumbi</div></div></div></div>
+  </div>
+</section>
+
+<section class="section section-cinza">
+  <div class="section-header">
+    <div class="section-eyebrow">Como funciona a entrada</div>
+    <h2>4 passos para garantir sua vaga</h2>
+    <p>Simples assim — sem papelada, sem complicação.</p>
+  </div>
+  <div class="steps-grid">
+    <div class="step-card"><div class="step-num">1</div><h4>Manda mensagem no WhatsApp</h4><p>Pergunta o que precisar — respondemos o dia todo.</p></div>
+    <div class="step-card"><div class="step-num">2</div><h4>Tour virtual por videochamada</h4><p>Ainda no interior? A gente faz uma videochamada para você ver o quarto antes de vir.</p></div>
+    <div class="step-card"><div class="step-num">3</div><h4>Reserva com 1 mês de caução</h4><p>Sem fiador, sem análise de crédito demorada.</p></div>
+    <div class="step-card"><div class="step-num">4</div><h4>Pronto — vaga garantida</h4><p>Chega em SP com a moradia já resolvida. Foca só na faculdade.</p></div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <h2>Garante sua vaga<br><em>antes de chegar em SP.</em></h2>
+  <p>Muitos estudantes fecham a vaga ainda do interior, por videochamada. As vagas costumam acabar antes do início do semestre.</p>
+  <a class="cta-final-btn"
+     onclick="gtag('event','conversion',{'send_to':'AW-18093610952/XaOkCNuozbocEMiv2rND','value':1.0,'currency':'EUR'})"
+     href="https://wa.me/34600000000?text=Ol%C3%A1!+Vou+estudar+em+SP+e+quero+saber+sobre+a+rep%C3%BAblica+perto+da+universidade"
+     target="_blank" rel="noopener">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.92 11.92 0 0012 0C5.37 0 0 5.37 0 12a11.9 11.9 0 001.64 6.07L0 24l6.12-1.6A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12a11.93 11.93 0 00-3.48-8.52zM12 22a9.93 9.93 0 01-5.05-1.38l-.36-.22-3.74.98 1-3.64-.24-.38A9.94 9.94 0 012 12C2 6.48 6.48 2 12 2a9.95 9.95 0 0110 10c0 5.52-4.48 10-10 10zm5.44-7.48c-.3-.15-1.76-.87-2.03-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.12 8.12 0 01-2.4-1.48 9.1 9.1 0 01-1.66-2.07c-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    Falar no WhatsApp agora
+  </a>
+  <div class="cta-urgency">Vagas limitadas para este semestre — confirme a disponibilidade</div>
+</section>
+
+<footer>
+  <p>República na Mooca · Rua San Gennaro, 76, Mooca, São Paulo — SP</p>
+  <p style="margin-top:6px"><a href="https://republicanamooca.com.br">← Voltar ao site principal</a></p>
+</footer>
+
+<a class="wa-float-btn"
+   onclick="gtag('event','conversion',{'send_to':'AW-18093610952/XaOkCNuozbocEMiv2rND','value':1.0,'currency':'EUR'})"
+   href="https://wa.me/34600000000?text=Ol%C3%A1!+Vou+estudar+em+SP+e+quero+saber+sobre+a+rep%C3%BAblica+perto+da+universidade"
+   target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M20.52 3.48A11.92 11.92 0 0012 0C5.37 0 0 5.37 0 12a11.9 11.9 0 001.64 6.07L0 24l6.12-1.6A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12a11.93 11.93 0 00-3.48-8.52zM12 22a9.93 9.93 0 01-5.05-1.38l-.36-.22-3.74.98 1-3.64-.24-.38A9.94 9.94 0 012 12C2 6.48 6.48 2 12 2a9.95 9.95 0 0110 10c0 5.52-4.48 10-10 10zm5.44-7.48c-.3-.15-1.76-.87-2.03-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07a8.12 8.12 0 01-2.4-1.48 9.1 9.1 0 01-1.66-2.07c-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+(function(){
+  var track=document.getElementById('carouselTrack');
+  var dots=document.querySelectorAll('.dot');
+  var cards=track.querySelectorAll('.uni-card');
+  var cur=0;
+
+  function go(i){
+    cur=Math.max(0,Math.min(i,cards.length-1));
+    var off=0;
+    for(var j=0;j<cur;j++) off+=cards[j].offsetWidth+16;
+    track.style.transform='translateX(-'+off+'px)';
+    dots.forEach(function(d,k){d.classList.toggle('active',k===cur);});
+  }
+
+  window.goTo=go;
+  window.shiftCarousel=function(d){go(cur+d);};
+
+  var tx=0,drag=false,dx=0;
+  track.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  track.addEventListener('touchend',function(e){
+    var d=tx-e.changedTouches[0].clientX;
+    if(Math.abs(d)>40) go(cur+(d>0?1:-1));
+  },{passive:true});
+  track.addEventListener('mousedown',function(e){drag=true;dx=e.clientX;e.preventDefault();});
+  window.addEventListener('mouseup',function(e){
+    if(!drag)return;
+    drag=false;
+    var d=dx-e.clientX;
+    if(Math.abs(d)>40) go(cur+(d>0?1:-1));
+  });
+})();
+
+function calcUpdate(val){
+  val=parseInt(val);
+  var slider=document.getElementById('rentSlider');
+  var pct=((val-800)/(2500-800))*100;
+  slider.style.setProperty('--pct',pct+'%');
+  document.getElementById('sliderVal').textContent='R$'+val.toLocaleString('pt-BR');
+  document.getElementById('cKitnet').textContent='R$'+val.toLocaleString('pt-BR');
+  var total=val+420;
+  document.getElementById('cKitnetTotal').textContent='R$'+total.toLocaleString('pt-BR');
+  var eco=total-650;
+  document.getElementById('cEconomy').textContent='R$'+eco.toLocaleString('pt-BR');
+  document.getElementById('cEconomyYear').textContent='R$'+(eco*12).toLocaleString('pt-BR')+' em 12 meses';
+}
+calcUpdate(1200);
+</script>
+</body>
+</html>
